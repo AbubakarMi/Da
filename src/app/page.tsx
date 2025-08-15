@@ -9,11 +9,14 @@ import { TaskForm } from './components/TaskForm';
 import { SidebarInset } from '@/components/ui/sidebar';
 import type { Task } from '@/types';
 import { MOCK_TASKS } from '@/lib/mock-data';
+import { TaskBreakdownDialog } from './components/TaskBreakdownDialog';
 
 export default function DashboardPage() {
   const [tasks, setTasks] = useState<Task[]>(MOCK_TASKS);
   const [isTaskFormOpen, setIsTaskFormOpen] = useState(false);
   const [editingTask, setEditingTask] = useState<Task | null>(null);
+  const [isBreakdownOpen, setIsBreakdownOpen] = useState(false);
+  const [breakdownTask, setBreakdownTask] = useState<Task | null>(null);
 
   const handleCreateTask = () => {
     setEditingTask(null);
@@ -57,6 +60,11 @@ export default function DashboardPage() {
     setIsTaskFormOpen(false);
     setEditingTask(null);
   };
+  
+  const handleBreakdownTask = (task: Task) => {
+    setBreakdownTask(task);
+    setIsBreakdownOpen(true);
+  };
 
   const upcomingTasks = useMemo(() => {
     const now = new Date();
@@ -79,6 +87,7 @@ export default function DashboardPage() {
             onEdit={handleEditTask}
             onDelete={handleDeleteTask}
             onToggleComplete={handleToggleComplete}
+            onBreakdown={handleBreakdownTask}
           />
         </main>
       </SidebarInset>
@@ -88,6 +97,11 @@ export default function DashboardPage() {
         onSave={handleSaveTask}
         task={editingTask}
         allTasks={tasks}
+      />
+      <TaskBreakdownDialog
+        isOpen={isBreakdownOpen}
+        onOpenChange={setIsBreakdownOpen}
+        task={breakdownTask}
       />
     </div>
   );

@@ -10,9 +10,10 @@ interface TaskListProps {
   onEdit: (task: Task) => void;
   onDelete: (taskId: string) => void;
   onToggleComplete: (taskId: string) => void;
+  onBreakdown: (task: Task) => void;
 }
 
-export function TaskList({ tasks, onEdit, onDelete, onToggleComplete }: TaskListProps) {
+export function TaskList({ tasks, onEdit, onDelete, onToggleComplete, onBreakdown }: TaskListProps) {
   const { todayTasks, upcomingTasks, pastTasks } = useMemo(() => {
     const today: Task[] = [];
     const upcoming: Task[] = [];
@@ -49,6 +50,7 @@ export function TaskList({ tasks, onEdit, onDelete, onToggleComplete }: TaskList
               onEdit={onEdit}
               onDelete={onDelete}
               onToggleComplete={onToggleComplete}
+              onBreakdown={onBreakdown}
             />
           ))}
         </div>

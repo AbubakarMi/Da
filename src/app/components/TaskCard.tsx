@@ -6,7 +6,7 @@ import { Card, CardHeader, CardTitle, CardContent, CardFooter } from '@/componen
 import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
-import { MoreVertical, Edit, Trash2, Flame, Zap, Snowflake } from 'lucide-react';
+import { MoreVertical, Edit, Trash2, Flame, Zap, Snowflake, Bot } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { format } from 'date-fns';
 
@@ -15,6 +15,7 @@ interface TaskCardProps {
   onEdit: (task: Task) => void;
   onDelete: (taskId: string) => void;
   onToggleComplete: (taskId: string) => void;
+  onBreakdown: (task: Task) => void;
 }
 
 const priorityConfig = {
@@ -23,7 +24,7 @@ const priorityConfig = {
   low: { icon: Snowflake, color: 'text-blue-500', bg: 'bg-blue-500/10', ring: 'ring-blue-500/30' },
 };
 
-export function TaskCard({ task, onEdit, onDelete, onToggleComplete }: TaskCardProps) {
+export function TaskCard({ task, onEdit, onDelete, onToggleComplete, onBreakdown }: TaskCardProps) {
   const { icon: Icon, color, bg, ring } = priorityConfig[task.priority];
   const isPast = new Date(task.endTime) < new Date() && !task.completed;
 
@@ -57,6 +58,10 @@ export function TaskCard({ task, onEdit, onDelete, onToggleComplete }: TaskCardP
             <DropdownMenuItem onClick={() => onEdit(task)}>
               <Edit className="mr-2 h-4 w-4" />
               Edit
+            </DropdownMenuItem>
+            <DropdownMenuItem onClick={() => onBreakdown(task)}>
+              <Bot className="mr-2 h-4 w-4" />
+              Breakdown
             </DropdownMenuItem>
             <DropdownMenuItem onClick={() => onDelete(task.id)} className="text-destructive">
               <Trash2 className="mr-2 h-4 w-4" />
