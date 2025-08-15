@@ -9,9 +9,9 @@ import { Label } from '@/components/ui/label';
 
 export default function LoginPage() {
   return (
-    <Card className="w-full max-w-sm">
+    <Card className="w-full shadow-none border-none">
       <CardHeader>
-        <CardTitle className="text-2xl font-headline">Welcome Back</CardTitle>
+        <CardTitle className="text-3xl font-headline">Welcome Back</CardTitle>
         <CardDescription>Enter your email below to login to your account.</CardDescription>
       </CardHeader>
       <CardContent className="grid gap-4">
@@ -23,13 +23,13 @@ export default function LoginPage() {
           <Label htmlFor="password">Password</Label>
           <Input id="password" type="password" required />
         </div>
-        <Button type="submit" className="w-full">
+        <Button type="submit" className="w-full mt-2">
           Sign In
         </Button>
       </CardContent>
-      <div className="mt-4 p-6 pt-0 text-center text-sm">
+      <div className="mt-4 text-center text-sm">
         Don&apos;t have an account?{' '}
-        <Link href="/register" className="underline text-primary">
+        <Link href="/register" className="underline font-medium text-primary">
           Sign up
         </Link>
       </div>
