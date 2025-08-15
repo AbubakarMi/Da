@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import {
   Sidebar,
   SidebarHeader,
@@ -17,6 +18,8 @@ import { Separator } from '@/components/ui/separator';
 import { LayoutDashboard, Settings, LogIn } from 'lucide-react';
 
 export function AppSidebar() {
+  const pathname = usePathname();
+
   return (
     <Sidebar>
       <SidebarHeader className="p-4">
@@ -33,15 +36,19 @@ export function AppSidebar() {
       <SidebarContent className="flex-1 p-4">
         <SidebarMenu>
           <SidebarMenuItem>
-            <SidebarMenuButton href="#" isActive>
-              <LayoutDashboard />
-              Dashboard
+            <SidebarMenuButton href="/" asChild isActive={pathname === '/'}>
+              <Link href="/">
+                <LayoutDashboard />
+                Dashboard
+              </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <SidebarMenuButton href="#">
-              <Settings />
-              Settings
+             <SidebarMenuButton href="/settings" asChild isActive={pathname === '/settings'}>
+              <Link href="/settings">
+                <Settings />
+                Settings
+              </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>
