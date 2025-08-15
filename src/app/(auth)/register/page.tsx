@@ -33,7 +33,7 @@ export default function RegisterPage() {
       </CardContent>
       <div className="mt-4 text-center text-sm">
         Already have an account?{' '}
-        <Link href="/login" className="underline font-medium text-primary">
+        <Link href="/login" className="font-medium text-primary hover:text-primary/80">
           Sign in
         </Link>
       </div>

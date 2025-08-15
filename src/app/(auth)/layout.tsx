@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import Image from 'next/image';
 
@@ -26,7 +28,7 @@ export default function AuthLayout({
                 href="https://www.nubentagroup.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="underline hover:text-primary"
+                className="font-medium text-primary/80 hover:text-primary transition-colors"
               >
                 Nubenta Technology
               </a>

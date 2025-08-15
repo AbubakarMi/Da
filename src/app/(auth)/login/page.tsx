@@ -29,7 +29,7 @@ export default function LoginPage() {
       </CardContent>
       <div className="mt-4 text-center text-sm">
         Don&apos;t have an account?{' '}
-        <Link href="/register" className="underline font-medium text-primary">
+        <Link href="/register" className="font-medium text-primary hover:text-primary/80">
           Sign up
         </Link>
       </div>
