@@ -78,6 +78,9 @@ export function AppSidebar() {
             </Link>
           </Button>
         </div>
+        <p className="text-xs text-muted-foreground text-center mt-4">
+          Powered By Nubenta Technology
+        </p>
       </SidebarFooter>
     </Sidebar>
   );
