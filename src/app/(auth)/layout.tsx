@@ -17,7 +17,7 @@ export default function AuthLayout({
                 <rect width="256" height="256" fill="none"></rect>
                 <path d="M128,24a104,104,0,1,0,104,104A104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Z" fill="currentColor"></path>
               </svg>
-              <h1 className="text-4xl font-headline font-bold text-primary">
+              <h1 className="text-4xl font-headline font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-primary animate-text-shine bg-[200%_auto]">
                 DayRic
               </h1>
             </div>
@@ -25,7 +25,7 @@ export default function AuthLayout({
             <p className="text-xs text-muted-foreground text-center mt-8">
               Powered By{' '}
               <a
-                href="https://www.nubentagroup.com"
+                href="https://nubentagroup.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium text-primary/80 hover:text-primary transition-colors"
