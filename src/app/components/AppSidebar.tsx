@@ -15,7 +15,7 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
-import { LayoutDashboard, Settings, LogIn } from 'lucide-react';
+import { LayoutDashboard, Settings, LogIn, PieChart } from 'lucide-react';
 
 export function AppSidebar() {
   const pathname = usePathname();
@@ -40,6 +40,14 @@ export function AppSidebar() {
               <Link href="/">
                 <LayoutDashboard />
                 Dashboard
+              </Link>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+           <SidebarMenuItem>
+            <SidebarMenuButton href="/stats" asChild isActive={pathname === '/stats'}>
+              <Link href="/stats">
+                <PieChart />
+                Stats
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
