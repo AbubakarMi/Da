@@ -14,7 +14,7 @@ function getTitleFromPathname(pathname: string) {
   if (pathname === '/') return 'Dashboard';
   if (pathname === '/stats') return 'Stats';
   if (pathname === '/settings') return 'Settings';
-  return 'FocusFlow';
+  return 'DayRic';
 }
 
 export function Header({ onNewTask }: HeaderProps) {

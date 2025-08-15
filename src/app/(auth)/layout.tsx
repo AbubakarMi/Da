@@ -18,7 +18,7 @@ export default function AuthLayout({
                 <path d="M128,24a104,104,0,1,0,104,104A104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Z" fill="currentColor"></path>
               </svg>
               <h1 className="text-4xl font-headline font-bold text-primary">
-                FocusFlow
+                DayRic
               </h1>
             </div>
             {children}
@@ -47,7 +47,7 @@ export default function AuthLayout({
          </div>
           <div className="mt-8 text-center max-w-md">
             <h2 className="text-3xl font-headline font-bold text-foreground">Master Your Day</h2>
-            <p className="text-muted-foreground mt-2">The ultimate platform for focus, scheduling, and achieving your goals. Unlock your potential with FocusFlow.</p>
+            <p className="text-muted-foreground mt-2">The ultimate platform for focus, scheduling, and achieving your goals. Unlock your potential with DayRic.</p>
           </div>
       </div>
     </div>

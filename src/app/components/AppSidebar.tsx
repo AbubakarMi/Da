@@ -29,7 +29,7 @@ export function AppSidebar() {
             <path d="M128,24a104,104,0,1,0,104,104A104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Z" fill="currentColor"></path>
           </svg>
           <div className="flex flex-col">
-            <h2 className="text-xl font-headline font-semibold text-primary">FocusFlow</h2>
+            <h2 className="text-xl font-headline font-semibold text-primary">DayRic</h2>
           </div>
         </div>
       </SidebarHeader>

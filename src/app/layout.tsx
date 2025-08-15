@@ -6,8 +6,8 @@ import { SidebarProvider } from '@/components/ui/sidebar';
 import { ThemeProvider } from './components/ThemeProvider';
 
 export const metadata: Metadata = {
-  title: 'FocusFlow',
-  description: 'A focus and scheduling app by FocusFlow',
+  title: 'DayRic',
+  description: 'A focus and scheduling app by DayRic',
 };
 
 export default function RootLayout({
