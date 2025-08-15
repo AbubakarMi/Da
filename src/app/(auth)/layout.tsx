@@ -21,7 +21,15 @@ export default function AuthLayout({
             </div>
             {children}
             <p className="text-xs text-muted-foreground text-center mt-8">
-              Powered By Nubenta Technology
+              Powered By{' '}
+              <a
+                href="https://www.nubentagroup.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-primary"
+              >
+                Nubenta Technology
+              </a>
             </p>
          </div>
       </div>
