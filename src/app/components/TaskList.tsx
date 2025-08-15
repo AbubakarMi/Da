@@ -42,7 +42,7 @@ export function TaskList({ tasks, onEdit, onDelete, onToggleComplete, onBreakdow
     tasklist.length > 0 && (
       <section>
         <h2 className="text-2xl font-headline font-semibold mb-4">{title}</h2>
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
           {tasklist.map((task) => (
             <TaskCard
               key={task.id}
