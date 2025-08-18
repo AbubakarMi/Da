@@ -54,7 +54,7 @@ export default function AuthLayout({
       <div className="hidden lg:flex flex-col items-center justify-center bg-muted p-8">
          <div className="w-full max-w-md aspect-square relative">
           <Image 
-            src="https://placehold.co/600x600.png"
+            src="/DayRic.png"
             alt="Productivity illustration"
             fill
             className="object-cover rounded-2xl shadow-xl"
